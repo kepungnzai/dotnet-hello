@@ -32,7 +32,7 @@ pipeline:
                   identifier: Run_2
                   spec:
                     shell: Sh
-                    command: dotnet run
+                    command: echo ppppppppp
           platform:
             arch: Amd64
             os: Linux
