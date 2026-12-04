@@ -28,11 +28,19 @@ pipeline:
                   type: Run
               - step:
                   type: Run
-                  name: Run_2
-                  identifier: Run_2
+                  name: Restore
+                  identifier: Restore
                   spec:
-                    shell: Sh
-                    command: echo "ppppppppp"
+                    shell: Bash
+                    command: dotnet restore
+              - step:
+                  type: Run
+                  name: Build
+                  identifier: Build
+                  spec:
+                    shell: Bash
+                    command: dotnet build --configuration Release --no-restore
+              
           platform:
             arch: Amd64
             os: Linux
