@@ -1,0 +1,14 @@
+inputSet:
+  name: Build_kepungnzai_dotnet_hello_1796420381212-push-trigger-input-set
+  identifier: Build_kepungnzai_dotnet_hello_1796420381212pushtriggerinputset
+  orgIdentifier: default
+  projectIdentifier: default_project
+  pipeline:
+    identifier: Build_kepungnzai_dotnet_hello_1796420381212
+    properties:
+      ci:
+        codebase:
+          build:
+            type: branch
+            spec:
+              branch: <+trigger.branch>
