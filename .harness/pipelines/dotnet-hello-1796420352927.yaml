@@ -3,6 +3,17 @@ pipeline:
   name: Build dotnet-hello
   orgIdentifier: default
   projectIdentifier: default_project
+  variables:
+    - name: environment
+      type: String
+      description: Target environment
+      required: true
+      value: <+input>.default(dev).allowedValues(dev,qa,prod)
+    - name: greeting
+      type: String
+      description: Message to print
+      required: false
+      value: <+input>.account.name>
   properties:
     ci:
       codebase:
