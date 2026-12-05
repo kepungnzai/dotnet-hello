@@ -14,9 +14,11 @@ pipeline:
         identifier: build
         name: build
         spec:
+          cloneCodebase: true
           caching:
             enabled: true
-          cloneCodebase: true
+          buildIntelligence:
+            enabled: true
           execution:
             steps:
               - step:
@@ -40,7 +42,6 @@ pipeline:
                   spec:
                     shell: Bash
                     command: dotnet build --configuration Release --no-restore
-              
           platform:
             arch: Amd64
             os: Linux
