@@ -13,7 +13,7 @@ pipeline:
       type: String
       description: Message to print
       required: false
-      value: <+input>.account.name>
+      value: <+input>.default(jeremy)
   properties:
     ci:
       codebase:
