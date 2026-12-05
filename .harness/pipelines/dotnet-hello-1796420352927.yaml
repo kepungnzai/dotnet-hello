@@ -36,7 +36,8 @@ pipeline:
                   identifier: echo
                   name: echo
                   spec:
-                    command: echo hello world
+                    shell: Sh
+                    command: echo <+pipeline.variables.greeting>
                   timeout: ""
                   type: Run
               - step:
