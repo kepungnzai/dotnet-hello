@@ -37,11 +37,13 @@ pipeline:
                   name: echo
                   spec:
                     shell: Sh
-                    command: echo <+pipeline.variables.greeting>
+                    command: |
+                      echo <+pipeline.variables.greeting>
+                      echo $API_TOKEN
+                    envVariables:
+                      API_TOKEN: <+secrets.getValue("test")>
                   timeout: ""
                   type: Run
-                  envVariables:
-                    API_TOKEN: <+secrets.getValue("test")>
               - step:
                   type: Run
                   name: Restore
