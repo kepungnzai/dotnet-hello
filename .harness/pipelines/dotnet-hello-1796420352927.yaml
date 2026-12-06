@@ -40,6 +40,8 @@ pipeline:
                     command: echo <+pipeline.variables.greeting>
                   timeout: ""
                   type: Run
+                  envVariables:
+                    API_TOKEN: <+secrets.getValue("mysecret")>
               - step:
                   type: Run
                   name: Restore
