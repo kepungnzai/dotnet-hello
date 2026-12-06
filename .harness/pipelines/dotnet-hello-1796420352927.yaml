@@ -41,7 +41,7 @@ pipeline:
                   timeout: ""
                   type: Run
                   envVariables:
-                    API_TOKEN: <+secrets.getValue("mysecret")>
+                    API_TOKEN: <+secrets.getValue("test")>
               - step:
                   type: Run
                   name: Restore
